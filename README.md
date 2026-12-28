@@ -7,20 +7,17 @@ I’m **Kenzie**, a student at **SMKN 2 Magelang**, Indonesia. I build web and m
 
 ## Selected work
 
-<a href="https://github.com/kenzieradhika/ai-esp"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/night/chip.svg" />
-  <img src="./assets/day/chip.svg" width="100%" alt="AI ESP — An offline Indonesian chat model on ESP32-S3. View the repository." />
-</picture></a>
+<p>
+  <a href="https://github.com/kenzieradhika/ai-esp"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/night/chip.svg" /><img src="./assets/day/chip.svg" width="100%" alt="AI ESP — An offline Indonesian chat model on ESP32-S3. View the repository." /></picture></a>
+</p>
 
-<a href="https://github.com/kenzieradhika/Orku"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/night/window.svg" />
-  <img src="./assets/day/window.svg" width="100%" alt="Orku — A small PHP 8.4 HTTP framework with routing and server-rendered templates. View the repository." />
-</picture></a>
+<p>
+  <a href="https://github.com/kenzieradhika/Orku"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/night/window.svg" /><img src="./assets/day/window.svg" width="100%" alt="Orku — A small PHP 8.4 HTTP framework with routing and server-rendered templates. View the repository." /></picture></a>
+</p>
 
-<a href="https://github.com/kenzieradhika/monitoring-suhu-python"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/night/monitor.svg" />
-  <img src="./assets/day/monitor.svg" width="100%" alt="DevMonitor Pro — A Python app for monitoring CPU, memory and battery usage on Windows. View the repository." />
-</picture></a>
+<p>
+  <a href="https://github.com/kenzieradhika/monitoring-suhu-python"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/night/monitor.svg" /><img src="./assets/day/monitor.svg" width="100%" alt="DevMonitor Pro — A Python app for monitoring CPU, memory and battery usage on Windows. View the repository." /></picture></a>
+</p>
 
 ## Behind the projects
 
