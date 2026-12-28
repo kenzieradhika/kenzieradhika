@@ -3,46 +3,34 @@
   <img src="./assets/day/magelang.svg" width="100%" alt="Kenzie Radhika, student developer in Magelang, Indonesia. Mochi types at a desk overlooking Borobudur." />
 </picture>
 
-I’m **Kenzie**, a student at **SMKN 2 Magelang**, Indonesia. I build web and mobile apps. I also built a language model that chats in Indonesian on a tiny ESP32-S3, even with Wi-Fi turned off.
+I’m **Kenzie**, a student at **SMKN 2 Magelang**, Indonesia. I build web and mobile apps and experiment with microcontrollers. I’m also building **Orku**, a small HTTP framework for PHP.
 
 ## Selected work
-
-<p>
-  <a href="https://github.com/kenzieradhika/ai-esp"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/night/chip.svg" /><img src="./assets/day/chip.svg" width="100%" alt="AI ESP — An offline Indonesian chat model on ESP32-S3. View the repository." /></picture></a>
-</p>
 
 <p>
   <a href="https://github.com/kenzieradhika/Orku"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/night/window.svg" /><img src="./assets/day/window.svg" width="100%" alt="Orku — A small PHP 8.4 HTTP framework with routing and server-rendered templates. View the repository." /></picture></a>
 </p>
 
-<p>
-  <a href="https://github.com/kenzieradhika/monitoring-suhu-python"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/night/monitor.svg" /><img src="./assets/day/monitor.svg" width="100%" alt="DevMonitor Pro — A Python app for monitoring CPU, memory and battery usage on Windows. View the repository." /></picture></a>
-</p>
-
-## Behind the projects
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/night/stats.svg" />
+  <img src="./assets/day/stats.svg" width="100%" alt="GitHub activity over 365 days, public repositories, stars, current and longest streaks, weekly contributions and top languages by code size." />
+</picture>
 
 <details>
-<summary><strong>How did I fit 28.9 million parameters on a chip?</strong></summary>
+<summary>How these numbers are calculated</summary>
 
-AI ESP keeps about **25 million parameters in flash storage**. For each token, the ESP32-S3 reads only the rows it needs. That leaves enough fast memory for the part of the model that does the calculations, so it can reply with Wi-Fi switched off.
+- **Activity** uses my GitHub contribution calendar. Each bar covers seven days, with the latest one ending today.
+- **Streaks** count consecutive days with contributions since I joined GitHub. Today stays open until the end of the UTC day.
+- **Repos and stars** count public repositories I own, excluding forks. **Languages** are ranked by bytes of code, excluding this profile repository as well.
 
-[Watch the demo](https://github.com/kenzieradhika/ai-esp/blob/main/media/esp32-ple-demo.gif) · [Read the benchmarks](https://github.com/kenzieradhika/ai-esp/blob/main/RESULTS.md)
+[View the calculations](./scripts/profile_stats.py) · [Check the eight-hour refresh](https://github.com/kenzieradhika/kenzieradhika/actions/workflows/profile.yml)
 
 </details>
 
-<details>
-<summary><strong>What’s on my workbench?</strong></summary>
-
-I’m learning Laravel, Flutter and Python through small projects. Here’s what I use and experiment with.
-
-- **Web** · PHP, Laravel, JavaScript, TypeScript, React, Next.js, Vue, Node.js
-- **Mobile** · Dart, Flutter, Kotlin
-- **Hardware** · ESP32, ESP8266, C++
-- **Data** · MySQL, PostgreSQL, SQLite
-- **Other languages** · Python, Go, Ruby
-- **Setup** · Git, GitHub, VS Code, Linux, Windows
-
-</details>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/night/stack.svg" />
+  <img src="./assets/day/stack.svg" width="100%" alt="Tech stack — HTML, PHP, JavaScript, TypeScript, Python, C++, Dart, Kotlin, Laravel, React, Next.js, Node.js, Vue, Flutter, MySQL, PostgreSQL. Tools and DevOps — Git, GitHub, VS Code, Linux, Windows, Bash, SQLite, ESP32. UI and UX — Figma, CSS, Tailwind, Three.js. Automation and AI — GitHub Actions, OpenAI, Claude, DeepSeek." />
+</picture>
 
 <details>
 <summary><strong>Give Mochi a fish</strong> 🐟</summary>
@@ -54,12 +42,10 @@ I’m learning Laravel, Flutter and Python through small projects. Here’s what
 
 </details>
 
----
+<h3 align="center">Find me here</h3>
 
 <p align="center">
-  <a href="https://github.com/kenzieradhika?tab=repositories">All repositories</a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/kenzieradhika?tab=stars">Stars</a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/kenzieradhika/kenzieradhika/tree/main/assets">Profile artwork</a>
+  <a href="https://github.com/kenzieradhika?tab=repositories"><img width="29%" src="./assets/github.svg" alt="My repositories on GitHub" /></a>
+  <a href="https://kenzierdhk.netlify.app/"><img width="29%" src="./assets/portfolio.svg" alt="Portfolio" /></a>
+  <a href="https://www.w3profile.com/KnXL/"><img width="29%" src="./assets/w3schools.svg" alt="W3Schools profile" /></a>
 </p>
